@@ -1,0 +1,64 @@
+Feature 7 - Printing 
+
+User Stories
+
+
+* As a creator, i would like to perform format converting/changing to the image that i uploaded.
+
+* As a creator, my customers should be able to download the image/s with a printable format they will choose.
+
+* As a buyer, i would like to download the image with the original file format.
+
+* As a buyer, i want to download different file formats of the same image that i bought.
+
+* As a buyer, i need to see various of file formats before downloading the image.
+
+* As a buyer, i need to download the image that i bought with a printable format.
+
+B.S.Ö
+*As a buyer, i would like the images that i can’t download be sent as mail
+
+*As a buyer, i need to download detail about images as a text. 
+
+*As a buyer, i should see different qualities  of image before download it.
+
+
+
+Feature 7 - Printing
+
+Functional Requirements
+
+* The creator should see a converting option once he finishes uploading the image.
+
+* The converting option should be reachable as well when creator checks his image/s anytime.
+
+* The converting option will include .PDF , .JPG , .PNG formats.
+
+* The buyer should see option/s which lets him to download the image in various formats.
+
+B.S.Ö
+*while downloading videos there should be button for sending mail.
+
+*while downloading video there should be button for downloading detail’s text
+
+*before download the image, there should be mini screen to choose quality
+
+
+Non-Functional Requirements
+
+* The convering option can include .ZIP format.
+
+* Multiple formats can be downloadable at the same time.
+
+* Buyer can see a bar/field which tells him how long it takes to perform converting process.
+
+User story
+
+
+Requirement
+
+*while downloading videos there should be button for sending mail.
+
+*while downloading video there should be button for downloading detail’s text
+
+*before download the image, there should be mini screen to choose quality

@@ -1,0 +1,31 @@
+Tagging of DA - Feature 4 ilk 4 madde
+
+Funtional Requirements
+
+* The creator should see a tagging section.
+
+* There needs to be a text  field to let creator enter tags.
+
+* The creator should be able to enter more than one tag.
+
+* After one tag entered, he should be able to enter more tags.
+
+* If the creator enters the same tag, he should see a warning message about it.
+
+* If the creator wants to delete existing tag/s, there needs to be an option to delete existing tags.
+
+* The tags shouldn't be more than 16 characters.
+
+* The creator can enter maximum 10 tags.
+
+
+Non-Funtional Requirements
+
+* The creator can use keyboard shortcuts to save the tag.
+
+* The text field needs to be adjustable.
+
+* The tagging section should be responsive.
+
+
+Burak Berkay Aydın

@@ -1,0 +1,18 @@
+User Stories
+
+Bir müşteri olarak ürünü convert edebilmeliyim
+Convert işlemine başlamadan önce çevrilecek dosya türlerini görmek isterim
+Satın aldığım ürünü convert ettikten sonra indirebilmeliyim
+
+Functional Req
+
+Ürünün sayfasının belli bir yerinde convert butonu olmalı
+Convert butonuna bastığımda aşağıda convert edebileceğim biçimleri görmeliyim.
+Conversion list ürünün türüne göre sıralanmalı.
+Convert edilecek formatın dosya büyüklük sınırı olmalı.
+
+Non-Functional Requirements 
+
+Convert butonunun en sağında indirme butonu gibi bir ibare olabilir. Mockupta örneği gösterilmiştir.
+Aynı anda iki farklı dosya türü convert edilebilmeli
+
